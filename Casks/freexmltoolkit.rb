@@ -1,9 +1,9 @@
 cask "freexmltoolkit" do
   arch arm: "arm64", intel: "x64"
 
-  version "3.9.2"
-  sha256 arm:   "d7253a0c581fa298db0ce5691fd0f51d18299673d44831f4e425c3393f831a52",
-         intel: "b4d56bb4e5a9518300c025ddd55560e209f137bfe08927d09d48e4e28252deae"
+  version "3.10.0"
+  sha256 arm:   "a1ca9e1deb58fcff80f2f283287608595ac245a6bdb3d2e165e22f0c4d8af5cc",
+         intel: "a356b03958f9513bee953e9d26eeb1114596418150e1885818e8762f09fb7e2b"
 
   url "https://github.com/karlkauc/FreeXmlToolkit/releases/download/v#{version}/FreeXmlToolkit-#{arch}-#{version}.dmg"
   name "FreeXmlToolkit"
